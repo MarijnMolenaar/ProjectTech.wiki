@@ -13,6 +13,11 @@ Job stories:
 4. Wanneer ik online een auto zoek wil ik een profiel aanmaken zodat autoeigenaren weten wie ik ben
 Requirements: Login systeem, swipe/like systeem, chatsysteem, filtersysteem.
 
-Doelgroep: mensen die online een occasion willen kopen. Als mensen een occasion willen kopen kijken ze vaak op plekken zoals autotrader of marktplaats. DIt zijn pagina's waar je honderden advertenties kan zien. Dit is wel efficient, maar het wordt snel saai en vermoeiend om langs al die advertenties te scrollen. Door een speels element zoals een swipe/likesysteem toe te voegen waar mensen een bod kunnen doen en een advertentie per keer zien wordt het zoeken naar auto's leuker gemaakt. 
+Doelgroep: mensen die online een occasion willen kopen. 
+
+Concurrentie: De doelgroep voor (jonge occasions) ligt tussen de 18- en 25 jaar oud (https://www.autoblog.nl/nieuws/bizar-zo-oud-is-de-gemiddelde-autokoper-92312). Deze doelgroep is al bekend met dating apps zoals Tinder, dus kaarten swipen komt ze bekend voor. 
+Als mensen een occasion willen kopen kijken ze vaak op plekken zoals autotrader of marktplaats. DIt zijn pagina's waar je honderden advertenties kan zien. Dit is wel efficient, maar het wordt snel saai en vermoeiend om langs al die advertenties te scrollen. Door een speels element zoals een swipe/likesysteem toe te voegen waar mensen een bod kunnen doen en een advertentie per keer zien wordt het zoeken naar auto's leuker gemaakt. 
+
+Wireframes:
 
 
