@@ -21,3 +21,12 @@ Als mensen een occasion willen kopen kijken ze vaak op plekken zoals autotrader 
 Wireframes:
 
 https://photos.app.goo.gl/pVns1TBVfYp2NrZr7
+
+## week 2
+
+Voor mijn project kan ik de volgende onderdelen gebruiken:
+- LICENSE
+- README.md
+- .gitignore
+- package/package-lock.json
+- 
