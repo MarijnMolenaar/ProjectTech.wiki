@@ -23,10 +23,15 @@ Wireframes:
 https://photos.app.goo.gl/pVns1TBVfYp2NrZr7
 
 ## week 2
-
+Project tech les 2
 Voor mijn project kan ik de volgende onderdelen gebruiken:
 - LICENSE
 - README.md
 - .gitignore
 - package/package-lock.json
-- 
+
+Backend les 2:
+
+Benodigde URL's voor mijn site:
+myapp/
+
