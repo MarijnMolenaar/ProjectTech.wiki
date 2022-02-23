@@ -33,5 +33,12 @@ Voor mijn project kan ik de volgende onderdelen gebruiken:
 Backend les 2:
 
 Benodigde URL's voor mijn site:
-myapp/
+myapp/index.html
+myapp/tags.html
+myapp/account.html
+myapp/chat.html (wordt waarschijnlijk een dummypagina)
+
+Progressie app bouwen
+Ik ben goed op weg met het bouwen van mijn feature. Voor de template engine heb ik PUG geinstalleerd. PUG maakt het voor de developer makkelijk om tags te schrijven, blokken code te herhalen en om in het algemeen mooie en nette code te schrijven. Ook heb ik bootstrap als standaard styling gebruikt. 
+
 
