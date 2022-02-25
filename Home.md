@@ -42,3 +42,5 @@ Progressie app bouwen -
 Ik ben goed op weg met het bouwen van mijn feature. Voor de template engine heb ik PUG geinstalleerd. PUG maakt het voor de developer makkelijk om tags te schrijven, blokken code te herhalen en om in het algemeen mooie en nette code te schrijven. Ook heb ik bootstrap als standaard styling gebruikt. 
 
 
+
+
