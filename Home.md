@@ -51,3 +51,5 @@ settings.json - Binnen dit bestand kan je heel spesifiek voorkeuren aanzetten. J
 
 Extentions - Veel code editors hebben support voor extentions. Dit zijn kleine plugins die extra functies aan je text editor kunnen toevoegen. Je hebt extenties voor het automatisch voltooien van codeblokken, het weghalen van willekeurige spaties, het opzetten van ssh servers, ect. Als er een software functie bestaat, bestaat er ook een downloadbare extentie voor. 
 
+Broswerify: Dit is een bundeler die modules kan requieren in de browser. Al je dependencies worden bij elkaar gebundeld en doorgegeven naar de browser, zodat die weet wat jouw applicatie nodig heeft. 
+
