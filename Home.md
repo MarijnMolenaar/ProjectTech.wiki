@@ -42,5 +42,12 @@ Progressie app bouwen -
 Ik ben goed op weg met het bouwen van mijn feature. Voor de template engine heb ik PUG geinstalleerd. PUG maakt het voor de developer makkelijk om tags te schrijven, blokken code te herhalen en om in het algemeen mooie en nette code te schrijven. Ook heb ik bootstrap als standaard styling gebruikt. 
 
 
+## week 3
+Project tech les 3:
 
+Text Editor thema's - Het is handig om een ander thema dan het standaardthema te gebruiken. Zelf gebruik ik voor Visual Studio Code het donker thema. Dit vind ik fijner dan het lichte thema, omdat je langer naar een donker thema kan kijken dan naar een licht thema, omdat je dan minder fel licht ziet. Ook vind ik het simpelweg gewoon mooier. 
+
+settings.json - Binnen dit bestand kan je heel spesifiek voorkeuren aanzetten. Je kan bijvoorbeeld symbolen remappen, code consistenter maken, autosave aanzetten, ect. Als je weet wat je doet, kan je je code editor echt helemaal eigen maken.
+
+Extentions - Veel code editors hebben support voor extentions. Dit zijn kleine plugins die extra functies aan je text editor kunnen toevoegen. Je hebt extenties voor het automatisch voltooien van codeblokken, het weghalen van willekeurige spaties, het opzetten van ssh servers, ect. Als er een software functie bestaat, bestaat er ook een downloadbare extentie voor. 
 
