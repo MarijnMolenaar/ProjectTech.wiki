@@ -39,7 +39,7 @@ myapp/account.html
 myapp/chat.html (wordt waarschijnlijk een dummypagina)
 
 Progressie app bouwen - 
-Ik ben goed op weg met het bouwen van mijn feature. Voor de template engine heb ik PUG geinstalleerd. PUG maakt het voor de developer makkelijk om tags te schrijven, blokken code te herhalen en om in het algemeen mooie en nette code te schrijven. Ook heb ik bootstrap als standaard styling gebruikt. 
+Ik ben goed op weg met het bouwen van mijn feature. Voor de template engine heb ik PUG geinstalleerd. Ik heb PUG gekozen, omdat het het voor de developer makkelijk om tags te schrijven, blokken code te herhalen en om in het algemeen mooie en nette code te schrijven. PUG zorgt er ook voor dat je makkelijk en snel data uit API's en databases kan ophalen. Ook heb ik bootstrap als standaard styling gebruikt. Ik ga het natuurlijk niet als enige styling gebruiken, maar het geeft de site een standaard uitelijk dat er beter uitziet dan HTML zonder styling.
 
 
 ## week 3
