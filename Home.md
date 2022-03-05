@@ -53,3 +53,10 @@ Extentions - Veel code editors hebben support voor extentions. Dit zijn kleine p
 
 Broswerify: Dit is een bundeler die modules kan requieren in de browser. Al je dependencies worden bij elkaar gebundeld en doorgegeven naar de browser, zodat die weet wat jouw applicatie nodig heeft. 
 
+Frontend les 3:
+In deze les hebben we API's besproken. Een API is een voorgeschreven programma of applicatie die extra functionaliteit toevoegt aan je webapp. Je hebt bijvoorbeeld API's voor Google maps, locatie, drag & drop, enzovoort. 
+
+Ook heb ik mijn feature vastgesteld en hoe progressive enhancement bij komt kijken:
+Feature: Like systeem
+Progressive enhancement: Tinder-achtige swipe animatie. 
+
