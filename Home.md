@@ -60,3 +60,6 @@ Ook heb ik mijn feature vastgesteld en hoe progressive enhancement bij komt kijk
 Feature: Like systeem
 Progressive enhancement: Tinder-achtige swipe animatie. 
 
+Backend les 3:
+Voor backend heb ik nu de routes aangemaakt. Ook heb ik de css bestanden geinclude met mijn server, zodat de pagina's een styling krijgen. 
+
