@@ -61,5 +61,5 @@ Feature: Like systeem
 Progressive enhancement: Tinder-achtige swipe animatie. 
 
 Backend les 3:
-Voor backend heb ik nu de routes aangemaakt. Ook heb ik de css bestanden geinclude met mijn server, zodat de pagina's een styling krijgen. 
+Voor backend heb ik nu de routes aangemaakt. Ook heb ik de css bestanden geinclude met mijn server, zodat de pagina's een styling krijgen. Ook heb ik Lint geinstalleerd. 
 
