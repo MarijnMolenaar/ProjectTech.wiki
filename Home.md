@@ -66,4 +66,4 @@ Voor backend heb ik nu de routes aangemaakt. Ook heb ik de css bestanden geinclu
 ## week 4
 
 Backend
-Voor backend heb ik deze week een database aangemaakt en een CRUD systeem gemaakt. Ik ga voor mijn feature niet alle functies van het CRUD systeem gebruiken, maar ik vind het wel goed om te weten hoe ik dit moet doen en hoe het werkt. 
+Voor backend heb ik deze week een database aangemaakt. Ik maak gebruik van MongoDB en Compass om de data in de database te visualiseren. Ook heb ik een CRUD systeem gemaakt. Ik ga voor mijn feature niet alle functies van het CRUD systeem gebruiken, maar ik vind het wel goed om te weten hoe ik dit moet doen en hoe het werkt. 
