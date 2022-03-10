@@ -63,3 +63,7 @@ Progressive enhancement: Tinder-achtige swipe animatie.
 Backend les 3:
 Voor backend heb ik nu de routes aangemaakt. Ook heb ik de css bestanden geinclude met mijn server, zodat de pagina's een styling krijgen. Ook heb ik Lint geinstalleerd. 
 
+## week 4
+
+Backend
+Voor backend heb ik deze week een database aangemaakt en een CRUD systeem gemaakt. Ik ga voor mijn feature niet alle functies van het CRUD systeem gebruiken, maar ik vind het wel goed om te weten hoe ik dit moet doen en hoe het werkt. 
