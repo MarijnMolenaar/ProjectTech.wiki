@@ -61,6 +61,8 @@ Voor backend heb ik nu de routes aangemaakt. Ook heb ik de css bestanden geinclu
 Backend
 Voor backend heb ik deze week een database aangemaakt. Ik maak gebruik van MongoDB en Compass om de data in de database te visualiseren. Ook heb ik een CRUD systeem gemaakt. Ik ga voor mijn feature niet alle functies van het CRUD systeem gebruiken, maar ik vind het wel goed om te weten hoe ik dit moet doen en hoe het werkt. 
 
+________________________________________________________________________________________________________________________________________
+
 # Concept
 
 Mijn concept: Marktplaats voor auto's in tinder-jasje. Kopers swipen auto's om op een speelse manier hun perfecte occasion te vinden.
@@ -81,8 +83,6 @@ https://photos.app.goo.gl/pVns1TBVfYp2NrZr7
 
 ## Design and styling:
 Door mensen door een aantal listings te laten swipen, kunnen zij op een overzichtelijke manier veel listings zien. Ze kunnen snel listings liken of disliken. Zo raken ze niet overwelmed met informatie, en kunnen ze op hun eigen tempo de advertenties bekijken. Ook is het wat leuker om te doen, doordat het swipen een soort speels element meegeeft. 
-
-__________________________________
 
 # Configuration
 
