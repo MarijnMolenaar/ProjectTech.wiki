@@ -1,6 +1,8 @@
 # # # Project Tech - Wiki
 ### Marijn Molenaar
 
+Weekverslag
+
 ## Week 1
 In deze week ben ik mij gaan oriënteren op het project. Ik heb dit project gekozen omdat het mij goed lijkt om te weten hoe de volledige infastructuur van websites werken. Dus niet alleen hoe je een site maakt maar ook live zet, onderhoud en kan updaten.
 
@@ -62,6 +64,8 @@ Backend
 Voor backend heb ik deze week een database aangemaakt. Ik maak gebruik van MongoDB en Compass om de data in de database te visualiseren. Ook heb ik een CRUD systeem gemaakt. Ik ga voor mijn feature niet alle functies van het CRUD systeem gebruiken, maar ik vind het wel goed om te weten hoe ik dit moet doen en hoe het werkt. 
 
 ________________________________________________________________________________________________________________________________________
+
+
 
 # Concept
 
