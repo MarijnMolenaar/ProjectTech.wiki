@@ -6,13 +6,6 @@ In deze week ben ik mij gaan oriënteren op het project. Ik heb dit project geko
 
 Idee: Marktplaats voor auto's in tinder-jasje. Kopers swipen auto's om op een speelse manier hun perfecte occasion te vinden.
 
-Job stories:
-1. Wanneer ik een auto wil kopen wil ik online kunnen zoeken zodat ik een groter aanbod kan zien.
-2. Wanneer ik een occasion wil kopen wil ik de eigenaar spreken zodat ik meer te weten kan komen over de auto
-3. Wanneer ik een auto ga kopen wil ik een bod doen zodat ik het iniciatief kan nemen
-4. Wanneer ik online een auto zoek wil ik een profiel aanmaken zodat autoeigenaren weten wie ik ben
-Requirements: Login systeem, swipe/like systeem, chatsysteem, filtersysteem.
-
 Doelgroep: mensen die online een occasion willen kopen. 
 
 Concurrentie: De doelgroep voor (jonge occasions) ligt tussen de 18- en 25 jaar oud (https://www.autoblog.nl/nieuws/bizar-zo-oud-is-de-gemiddelde-autokoper-92312). Deze doelgroep is al bekend met dating apps zoals Tinder, dus kaarten swipen komt ze bekend voor. 
@@ -67,3 +60,67 @@ Voor backend heb ik nu de routes aangemaakt. Ook heb ik de css bestanden geinclu
 
 Backend
 Voor backend heb ik deze week een database aangemaakt. Ik maak gebruik van MongoDB en Compass om de data in de database te visualiseren. Ook heb ik een CRUD systeem gemaakt. Ik ga voor mijn feature niet alle functies van het CRUD systeem gebruiken, maar ik vind het wel goed om te weten hoe ik dit moet doen en hoe het werkt. 
+
+# Concept
+
+Mijn concept: Marktplaats voor auto's in tinder-jasje. Kopers swipen auto's om op een speelse manier hun perfecte occasion te vinden.
+
+
+## Job stories:
+1. Wanneer ik een auto wil kopen wil ik online kunnen zoeken zodat ik een groter aanbod kan zien.
+2. Wanneer ik een occasion wil kopen wil ik de eigenaar spreken zodat ik meer te weten kan komen over de auto
+3. Wanneer ik een auto ga kopen wil ik een bod doen zodat ik het iniciatief kan nemen
+4. Wanneer ik online een auto zoek wil ik een profiel aanmaken zodat autoeigenaren weten wie ik ben
+
+## Requirements:
+Login systeem, swipe/like systeem, chatsysteem, filtersysteem.
+
+## Interface:
+Wireframes van de interface
+https://photos.app.goo.gl/pVns1TBVfYp2NrZr7
+
+## Design and styling:
+Door mensen door een aantal listings te laten swipen, kunnen zij op een overzichtelijke manier veel listings zien. Ze kunnen snel listings liken of disliken. Zo raken ze niet overwelmed met informatie, en kunnen ze op hun eigen tempo de advertenties bekijken. Ook is het wat leuker om te doen, doordat het swipen een soort speels element meegeeft. 
+
+# Configuration
+
+
+## Text Editor:
+Als Text editor gebruik ik Visual Studio Code. Dit is een text editor van Microsoft. Het voordeel van de teksteditor is dat ie is uitgerust met een ingebouwde terminal, console, foutendetectie en plugins. Daarnaast zijn er veel verschillende opties voor thema's, kleurenpaletten en zoekopties. 
+
+## Command line:
+
+Voor de command line interface gebruik ik windows Powershell (voor database operaties) en voor git gebruik ik Git Bash. Ik ondervond zelf problemen als ik Git binnen powershell gebruikte, dus heb ik hiervoor een aparte terminal voor gedownload. Git bash is erg lichtgewicht, en ziet er strak uit door het gebruik van verschillende kleuren in de interface. 
+
+## Coding standards:
+
+Door structuur aan te brengen in mijn code, weten anderen ook wat ik aan het doen ben. Ik maak gebruik van comments waar het nodig is, probeer samenhangende code bij elkaar te zetten en maak gebruik van logische bestandsnamen. Op die manier zit er een standaard kwaliteit aan mijn werk wat voor overzicht en duidelijkheid zorgt.
+
+## Linters:
+
+Door gebruik te maken van eslint kan ik fouten opsporen en oplossen. Het voordeel van een linter is dat je code een standaard look and feel krijgt, dat je code beter leesbaar is en dat je het sneller ziet wanneer iets niet staat zoals het hoort. 
+
+## Deployment:
+
+Ik ga mijn applicatie laten draaien op Heroku. Heroku is een hosting platform waarbij je een stukje van een server krijgt waarmee je alles kan doen wat je wilt. Er zijn meerdere hosting platforms, maar mijn voorkeur gaat uit naar Heroku omdat het erg snel en gebruiksvriendelijk is om je site live te zetten. 
+
+# Server side:
+
+## Templating engine
+Als templating engine gebruik ik Pug. Met pug kan je makkelijk HTML tags genereren, blokken code herhalen en overzicht in je code krijgen. Je schrijft code in de Pug syntax, waarna deze syntax wordt overgezet in HTML tags. Met pug hoef je niet volledige blokken html te schrijven, je hoeft alleen de 1e tags zonder haakjes te schrijven. `<H3> Hier wat tekst </h3> ` kan je bijvoorbeeld schrijven met `h3 Hier wat tekst`. Dit zorgt voor overzicht tijdens het schrijven van code.
+
+## Database:
+
+Voor de database maak ik gebruik van Atlas. Atlas is een cloud-based database die je aan je applicatie kunt hangen. Met een database kan je synamische content genereren die je niet hard in je code hoeft te zetten. Het voordeel hiervan is dat je makkelijk en snel veel data kunt ophalen, opslaan en aanpassen.
+
+# Client side:
+
+## Javascript concepts:
+
+Aan de client side gebeuren alle database operations. Data wordt opgevraagd, aangepast en toegevoegd d.m.v. database query's. Ook wordt hier de database verbinding gemaakt. 
+
+# Meta:
+
+## Progress:
+
+Voor mijn gevoel heb ik op het moment van schrijven wel een heleboel gedaan, maar ik ben nog niet helemaal waar ik wil zijn. Ik heb bijvoorbeeld wel de HTML/JS elementen, een database, een CRUD systeem, maar het werkt nog niet in de browser. Waar ik mij nog op moet focussen is het tonen van data in de browser, en het updaten van de listings binnen de browser.
