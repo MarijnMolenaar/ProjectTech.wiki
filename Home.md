@@ -37,7 +37,8 @@ myapp/chat.html (wordt waarschijnlijk een dummypagina)
 
 Frontend les 2:
 In deze les kregen we de introductie over API's. Een api bied een deur voor andere software in jouw applicatie om verschillende functies uit te voeren. Hierdoor kan jouw applicatie communiceren met andere systemen. Met een Google Maps API kan je bijvoorbeeld een kaart op jouw website zetten. Ook kunnen API's gebruikt worden in de gebruikservaring van de sitebezoekers verbeteren. 
-Progressie app bouwen - 
+
+## Progressie app bouwen - 
 Ik ben goed op weg met het bouwen van mijn feature. Voor de template engine heb ik PUG geinstalleerd. Ik heb PUG gekozen, omdat het het voor de developer makkelijk om tags te schrijven, blokken code te herhalen en om in het algemeen mooie en nette code te schrijven. PUG zorgt er ook voor dat je makkelijk en snel data uit API's en databases kan ophalen. Ook heb ik bootstrap als standaard styling gebruikt. Ik ga het natuurlijk niet als enige styling gebruiken, maar het geeft de site een standaard uitelijk dat er beter uitziet dan HTML zonder styling.
 
 
