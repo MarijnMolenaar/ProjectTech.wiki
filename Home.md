@@ -45,6 +45,10 @@ Ik ben goed op weg met het bouwen van mijn feature. Voor de template engine heb 
 ## week 3
 Project tech les 3:
 
+Tijdens deze les hebben we een aantal zaken besproken en geinstalleerd die het leven voor developers een stuk makkelijker maken:
+***
+
+
 Text Editor thema's - Het is handig om een ander thema dan het standaardthema te gebruiken. Zelf gebruik ik voor Visual Studio Code het donker thema. Dit vind ik fijner dan het lichte thema, omdat je langer naar een donker thema kan kijken dan naar een licht thema, omdat je dan minder fel licht ziet. Ook vind ik het simpelweg gewoon mooier. 
 
 settings.json - Binnen dit bestand kan je heel spesifiek voorkeuren aanzetten. Je kan bijvoorbeeld symbolen remappen, code consistenter maken, autosave aanzetten, ect. Als je weet wat je doet, kan je je code editor echt helemaal eigen maken.
