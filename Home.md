@@ -69,6 +69,13 @@ In les 4 hebben we de api's verder besproken. Er was niet veel nieuwe stof, we w
 
 Project tech les 4:
 In deze les hebben we het gehad over licenses. Licenses zijn een soort contracten waarin staat wie je code mag gebruiken en onder welke voorwaarden. We hebben besproken en onderzocht welke licenses bij welk project horen, en waarom je licenses zou moeten gebruiken. 
+
+## week 5
+
+In deze week ben ik van plan alles af te ronden. Ik heb een to-do lijst die ik nog wil afwerken:
+
+- Progressive enhancement
+- Read en Update via de browser laten werken
 ________________________________________________________________________________________________________________________________________
 
 
@@ -123,7 +130,7 @@ Als templating engine gebruik ik Pug. Met pug kan je makkelijk HTML tags generer
 
 ## Database:
 
-Voor de database maak ik gebruik van Atlas. Atlas is een cloud-based database die je aan je applicatie kunt hangen. Met een database kan je synamische content genereren die je niet hard in je code hoeft te zetten. Het voordeel hiervan is dat je makkelijk en snel veel data kunt ophalen, opslaan en aanpassen.
+Voor de database maak ik gebruik van Mongodb Compass. Dit is een lokale database die je aan je applicatie kunt hangen. Met een database kan je synamische content genereren die je niet hard in je code hoeft te zetten. Het voordeel hiervan is dat je makkelijk en snel veel data kunt ophalen, opslaan en aanpassen. 
 
 # Client side:
 
@@ -135,4 +142,6 @@ Aan de client side gebeuren alle database operations. Data wordt opgevraagd, aan
 
 ## Progress:
 
-Voor mijn gevoel heb ik op het moment van schrijven (14-2-2022) wel een heleboel gedaan, maar ik ben nog niet helemaal waar ik wil zijn. Ik heb bijvoorbeeld wel de HTML/JS elementen, een database, een CRUD systeem, maar het werkt nog niet in de browser. Database operaties kunnen alleen worden uitgevoerd met statische data die in de code staat, en nog niet met het POST request door de browser. Het is enorm frustrerend, want ik weet dat ik wel veel heb, maar ik zou het a1 assesment op dit moment niet halen. Waar ik mij nog op moet focussen is het tonen van data in de browser, en het updaten van de listings binnen de browser.
+Het project verliep voor mijn gevoel erg goed. Ik heb in week 1 t/m 4 veel kunnen doen. Dit kwam vooral doordat ik in het verleden al met git heb gewerkt, dus het was geen onbekend terrein. 
+
+Maar tegen het einde van Assesment 1 ben ik aan het vastlopen. Voor mijn gevoel heb ik op het moment van schrijven (14-2-2022) wel een heleboel gedaan, maar ik ben nog niet helemaal waar ik wil zijn. Ik heb bijvoorbeeld wel de HTML/JS elementen, een database, een CRUD systeem, maar het werkt nog niet in de browser. Database operaties kunnen alleen worden uitgevoerd met statische data die in de code staat, en nog niet met het POST request door de browser. Het is enorm frustrerend, want ik weet dat ik wel veel heb, maar ik zou het a1 assesment op dit moment niet halen. Waar ik mij nog op moet focussen is het tonen van data in de browser, en het updaten van de listings binnen de browser. Hopelijk kan extra hulp krijgen van een student-assistent, docent of andere bron. Ik ga hier actief naar op zoek op teams en online. 
