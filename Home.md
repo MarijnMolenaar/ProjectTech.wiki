@@ -1,6 +1,8 @@
 # # # Project Tech - Wiki
 ### Marijn Molenaar
 
+_Dit is mijn wiki. In mijn wiki beschrijf ik het verloop van dit project in detail. Ik bespreek per week wat ik gedaan heb, hoe dat ging en wat ik nog kan verbeteren. Ook bespreek ik een aantal korte onderwerpen die onderdeel uitmaken van het project._
+
 Weekverslag
 
 ## Week 1
