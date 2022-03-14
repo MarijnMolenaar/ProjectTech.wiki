@@ -60,9 +60,15 @@ Voor backend heb ik nu de routes aangemaakt. Ook heb ik de css bestanden geinclu
 
 ## week 4
 
-Backend
+
+Backend les 4:
 Voor backend heb ik deze week een database aangemaakt. Ik maak gebruik van MongoDB en Compass om de data in de database te visualiseren. Ook heb ik een CRUD systeem gemaakt. Ik ga voor mijn feature niet alle functies van het CRUD systeem gebruiken, maar ik vind het wel goed om te weten hoe ik dit moet doen en hoe het werkt. 
 
+Frontend les 4:
+In les 4 hebben we de api's verder besproken. Er was niet veel nieuwe stof, we werken in de les verder aan onze applicatie.
+
+Project tech les 4:
+In deze les hebben we het gehad over licenses. Licenses zijn een soort contracten waarin staat wie je code mag gebruiken en onder welke voorwaarden. We hebben besproken en onderzocht welke licenses bij welk project horen, en waarom je licenses zou moeten gebruiken. 
 ________________________________________________________________________________________________________________________________________
 
 
@@ -129,4 +135,4 @@ Aan de client side gebeuren alle database operations. Data wordt opgevraagd, aan
 
 ## Progress:
 
-Voor mijn gevoel heb ik op het moment van schrijven wel een heleboel gedaan, maar ik ben nog niet helemaal waar ik wil zijn. Ik heb bijvoorbeeld wel de HTML/JS elementen, een database, een CRUD systeem, maar het werkt nog niet in de browser. Waar ik mij nog op moet focussen is het tonen van data in de browser, en het updaten van de listings binnen de browser.
+Voor mijn gevoel heb ik op het moment van schrijven (14-2-2022) wel een heleboel gedaan, maar ik ben nog niet helemaal waar ik wil zijn. Ik heb bijvoorbeeld wel de HTML/JS elementen, een database, een CRUD systeem, maar het werkt nog niet in de browser. Database operaties kunnen alleen worden uitgevoerd met statische data die in de code staat, en nog niet met het POST request door de browser. Het is enorm frustrerend, want ik weet dat ik wel veel heb, maar ik zou het a1 assesment op dit moment niet halen. Waar ik mij nog op moet focussen is het tonen van data in de browser, en het updaten van de listings binnen de browser.
