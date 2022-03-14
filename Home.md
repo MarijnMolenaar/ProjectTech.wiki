@@ -99,7 +99,9 @@ Mijn concept: Marktplaats voor auto's in tinder-jasje. Kopers swipen auto's om o
 4. Wanneer ik online een auto zoek wil ik een profiel aanmaken zodat autoeigenaren weten wie ik ben
 
 ## Requirements:
-Login systeem, swipe/like systeem, chatsysteem, filtersysteem.
+User id - om listings te kunnen liken, moet er minimaal 1 gebruiker geregistreerd staan.
+
+swipe/like systeem - Om listings te kunnen liken moet er een manier zijn om dit binnen de browser te doen. Dit kan door middel van een button of nog beter - door een foto naar links of rechts te kunnen swipen. Dit is een onderdeel van progressive enhancement. 
 
 ## Interface:
 Wireframes van de interface
