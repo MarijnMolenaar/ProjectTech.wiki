@@ -118,6 +118,7 @@ Door mensen door een aantal listings te laten swipen, kunnen zij op een overzich
 
 ## Text Editor:
 Als Text editor gebruik ik Visual Studio Code. Dit is een text editor van Microsoft. Het voordeel van de teksteditor is dat ie is uitgerust met een ingebouwde terminal, console, foutendetectie en plugins. Daarnaast zijn er veel verschillende opties voor thema's, kleurenpaletten en zoekopties. 
+Persoonlijk vind ik het fijner om met VSC te werken ipv Sublime Text. Toen ik begon met coderen maakte ik wel gebruik van sublime, door de simpele interface en omdat iedereen het gebruikte op het mbo. Maar naarmate de jaren verstreekte ben ik meer en meer VSC gaan gebruiken door de toegevoegde functionaliteiten, en doordat ik simpelweg toe was aan een een nieuwe werkomgeving.
 
 ## Command line:
 
