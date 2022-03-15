@@ -92,7 +92,7 @@ ________________________________________________________________________________
 
 # Concept
 
-Mijn concept: Marktplaats voor auto's in tinder-jasje. Kopers swipen auto's om op een speelse manier hun perfecte occasion te vinden.
+Mijn concept: Marktplaats voor auto's in tinder-jasje. Het lijkt mij erg interessant om occasions kopen in een nieuw jasje te steken. Tegenwoordig heb je veel sites waarop je auto's kan kopen, maar deze zien er allemaal hetzelfde uit. Het zijn eindeloze lijsten met auto's waaruit je kan kiezen. Door de gebruiker steeds een listing per keer te tonen, kan je sneller door een lijst heen lopen, en kan je meteen een speels element toevoegen door dingen te liken/disliken. Hierdoor wordt het voor gebruikers leuker om auto's te zoeken, terwijl het minder vermoeiend is dan door een lange lisjt heen te scrollen.
 
 
 ## Job stories:
@@ -110,6 +110,8 @@ swipe/like systeem - Om listings te kunnen liken moet er een manier zijn om dit 
 Wireframes van de interface
 https://photos.app.goo.gl/pVns1TBVfYp2NrZr7
 
+Ik wil voor mijn app een tinder-achtig uitelijk maken, waarbij de gebruiker door een aantal listings kan swipen. Dit is een bekend uitelijk voor de meeste gebruikers, en is snel te leren voor mensen die er minder bekend mee zijn. 
+
 ## Design and styling:
 Door mensen door een aantal listings te laten swipen, kunnen zij op een overzichtelijke manier veel listings zien. Ze kunnen snel listings liken of disliken. Zo raken ze niet overwelmed met informatie, en kunnen ze op hun eigen tempo de advertenties bekijken. Ook is het wat leuker om te doen, doordat het swipen een soort speels element meegeeft. 
 
@@ -122,7 +124,12 @@ Persoonlijk vind ik het fijner om met VSC te werken ipv Sublime Text. Toen ik be
 
 ## Command line:
 
-Voor de command line interface gebruik ik windows Powershell (voor database operaties) en voor git gebruik ik Git Bash. Ik ondervond zelf problemen als ik Git binnen powershell gebruikte, dus heb ik hiervoor een aparte terminal voor gedownload. Git bash is erg lichtgewicht, en ziet er strak uit door het gebruik van verschillende kleuren in de interface. 
+Voor de command line interface gebruik ik windows Powershell (voor database operaties) en voor git gebruik ik Git Bash. De terminal werkt prima voor database werk, en ik weet er geen beter alternatief voor (op Windows 11). 
+
+Ik ondervond zelf problemen als ik Git binnen powershell gebruikte, dus heb ik hiervoor een aparte terminal voor gedownload. Git Bash is een BASH emulatir die zich net als Git gedraagt. Git bash is erg lichtgewicht, en ziet er strak uit door het gebruik van verschillende kleuren in de interface. Het voordeel van Git Bash tegenover andere teminals vind ik overzichtelijkheid. Er worden kleuren gebruikt op een manier die mij erg aanspreken. Als je bijvoorbeeld een map open hebt staan wordt die als geel gemarkeerd, en je branch wordt als blauw gemarkeerd. ZO zie je in een oogopslag wat wat is. 
+
+![image](https://user-images.githubusercontent.com/32360693/158410980-72518e4f-7ada-451e-875e-385a2b26219f.png)
+
 
 ## Coding standards:
 
