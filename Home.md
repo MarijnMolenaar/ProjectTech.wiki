@@ -65,6 +65,9 @@ Progressive enhancement: Tinder-achtige swipe animatie.
 Backend les 3:
 Voor backend heb ik nu de routes aangemaakt. Ook heb ik de css bestanden geinclude met mijn server, zodat de pagina's een styling krijgen. Ook heb ik Lint geinstalleerd. 
 
+## Progressie app bouwen - 
+HTML pagina's aangemaakt met bijbehorende routes, settings.json aangemaakt, body-pharser (middleware) en dotenv (zorgt ervoor dat je .env bestanden kan gebruiken) geinstalleerd. 
+
 ## week 4
 
 
