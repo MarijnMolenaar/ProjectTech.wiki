@@ -133,11 +133,19 @@ Ik ondervond zelf problemen als ik Git binnen powershell gebruikte, dus heb ik h
 
 ## Coding standards:
 
-Door structuur aan te brengen in mijn code, weten anderen ook wat ik aan het doen ben. Ik maak gebruik van comments waar het nodig is, probeer samenhangende code bij elkaar te zetten en maak gebruik van logische bestandsnamen. Op die manier zit er een standaard kwaliteit aan mijn werk wat voor overzicht en duidelijkheid zorgt.
+Door structuur aan te brengen in mijn code, weten anderen ook wat ik aan het doen ben. Ik maak gebruik van comments waar het nodig is, probeer samenhangende code bij elkaar te zetten en maak gebruik van logische bestandsnamen. Op die manier zit er een standaard kwaliteit aan mijn werk wat voor overzicht en duidelijkheid zorgt. Ik probeer mij aan de standaarden te houden door de volgende dingen te checken tijdens coderen:
+
+- Code nooit langer schrijven dan de pagina zelf (links uitgezonderd)
+- Altijd een regel tussen variables en functies
+- Classes van HTML elementen altijd als eerste schrijven direct na de tag
+- Comments waar nodig
+- Automatische uitlijning uitvoeren wanneer je klaar bent met schrijven
 
 ## Linters:
 
 Door gebruik te maken van eslint kan ik fouten opsporen en oplossen. Het voordeel van een linter is dat je code een standaard look and feel krijgt, dat je code beter leesbaar is en dat je het sneller ziet wanneer iets niet staat zoals het hoort. 
+
+Ik maak gebruik van ESlint. Dit is een tool die Javascript code kan analyseren en fouten detecteren. De fouten worden germarkeerd met een rood lijntje onder de code. Het voordeel van ESlint is dat je de regels volledig kan aanpassen. Ook kunnen er regels geimporteerd en toegevoegd worden, aan de hand van jouw coderingsstijl en voorkeuren. 
 
 ## Deployment:
 
