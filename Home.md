@@ -158,7 +158,7 @@ Als templating engine gebruik ik Pug. Met pug kan je makkelijk HTML tags generer
 
 ## Database:
 
-Voor de database maak ik gebruik van Mongodb Compass. Dit is een lokale database die je aan je applicatie kunt hangen. Met een database kan je synamische content genereren die je niet hard in je code hoeft te zetten. Het voordeel hiervan is dat je makkelijk en snel veel data kunt ophalen, opslaan en aanpassen. 
+Voor de database maak ik gebruik van Mongodb Compass. Dit is een lokale database die je aan je applicatie kunt hangen. Met een database kan je synamische content genereren die je niet hard in je code hoeft te zetten. Het voordeel hiervan is dat je makkelijk en snel veel data kunt ophalen, opslaan en aanpassen. Je kan deze data opvragen door query's te schrijven die data uit de database lezen en op het scherm zetten. 
 
 # Client side:
 
