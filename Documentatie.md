@@ -1,1 +1,0 @@
-In dit document beschrijf ik het verloop, de progressie en de mijlpalen durende Project Tech
