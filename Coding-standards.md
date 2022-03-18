@@ -6,3 +6,5 @@ Door structuur aan te brengen in mijn code, weten anderen ook wat ik aan het doe
 * Classes van HTML elementen altijd als eerste schrijven direct na de tag
 * Comments waar nodig
 * Automatische uitlijning uitvoeren wanneer je klaar bent met schrijven
+
+Coding standards kunnen ook bereikt worden door gebruik te maken van plugins zoals eslint, meer daarover later in dit verslag.
