@@ -61,5 +61,8 @@ Project tech les 4: In deze les hebben we het gehad over licenses. Licenses zijn
 ## week 5
 In deze week ben ik van plan alles af te ronden. Ik heb een to-do lijst die ik nog wil afwerken:
 
+## herkansing
+Tijdens de herkansing was mijn doel om alle losstaande systemen aan elkaar te verbinden. Dingen zoals post request en update werkten op zichzelf wel, maar nog niet in combinatie met elkaar. Het post request haalde wel data op maar gaf het nog niet door aan de server. De update functie werkte wel, maar alleen met data die hard in de code stond. Door het id op te halen van de database tabellen, en deze dan vervolgens te combineren met de data uit het post request heb ik dit kunnen oplossen.
+
 Progressive enhancement
 Read en Update via de browser laten werken
