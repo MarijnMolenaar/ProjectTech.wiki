@@ -64,5 +64,13 @@ In deze week ben ik van plan alles af te ronden. Ik heb een to-do lijst die ik n
 ## herkansing
 Tijdens de herkansing was mijn doel om alle losstaande systemen aan elkaar te verbinden. Dingen zoals post request en update werkten op zichzelf wel, maar nog niet in combinatie met elkaar. Het post request haalde wel data op maar gaf het nog niet door aan de server. De update functie werkte wel, maar alleen met data die hard in de code stond. Door het id op te halen van de database tabellen, en deze dan vervolgens te combineren met de data uit het post request heb ik dit kunnen oplossen.
 
+Er zijn een aantal dingen die ik door tijdnood en door het teamgedeelte helaas niet heb kunnen oplossen. Ik heb hier wel naar gekeken, maar ik ben niet aan de volgende dingen toegekomen:
+
+* Afbeeldingen opslaan in mongodb. Ik heb wel ontdekt dat dit kan met behulp van GridFS. Hiermee kan je delen van bestanden (chuncks) opslaan met een groote van 255kb. Met deze functie zou je afbeeldingen en gifs moeten kunnen opslaan.
+
+* Individuele tabellen updaten. Ik heb dit wel eerst bereikt met de updateOne fucntie, maar dit werkte niet meer goed nadat ik de tabellen heb geloopt voor elke database tabel. Ik heb dit nog niet kunnen oplossen.
+
+* API's. Een api kan je zien als een backdoor die andere software toegang geeft tot jouw code. Je kan api's gebruiken om extra functionaliteit aan je website toe te voegen. Ik ben hier nog niet aan toegekomen.  
+
 Progressive enhancement
 Read en Update via de browser laten werken
